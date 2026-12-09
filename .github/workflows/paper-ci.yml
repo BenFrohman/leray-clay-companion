@@ -64,7 +64,7 @@ jobs:
 
       - name: Build paper (Tectonic = XeTeX engine, runs BibTeX as needed)
         working-directory: paper
-        run: tectonic -k --print leray-clay-companion.tex
+        run: tectonic -k --keep-logs --print leray-clay-companion.tex
 
       - name: Fail on LaTeX errors or undefined references
         working-directory: paper

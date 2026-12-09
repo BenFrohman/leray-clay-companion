@@ -11,3 +11,11 @@ paper/*.xdv
 lean-audit/
 # Local source material (third-party PDFs and renders), never committed
 sources/
+# CI certificate output and installers
+cert/
+elan-init.sh
+# Editors and OS
+.DS_Store
+*.swp
+.vscode/
+.idea/
