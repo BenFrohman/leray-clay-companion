@@ -114,7 +114,7 @@ The template footer says Apache-2.0; the paper overrides it to CC-BY-4.0.
 | `LerayClay/Semantics.lean` | Truth Gate lock: paper transcriptions, formal claims, correspondences, public theorems |
 | `LerayClay/AuditTruthGate.lean` | `#print axioms` for every Truth Gate public theorem |
 | `truth-gate.lock.json`, `scripts/lock-entries.json`, `scripts/make-lock.py` | Lock hashes, quotes and the generator |
-| `scripts/verify-lock.sh`, `TRUTH_GATE.md` | Truth Gate checker and its rules |
+| `scripts/verify-lock.sh`, `TRUTH_GATE.md`, `ALIGNMENT_AUDIT.md` | Truth Gate checker, its rules, and the paper-to-Lean alignment audit |
 | `scripts/check_axioms.sh`, `scripts/check_axiom_log.py` | Lean build + source scan + axiom audit |
 | `scripts/check_paper.py` | Paper checks (incl. Lean-name linkage) |
 | `.github/workflows/paper-ci.yml` | CI: Lean job (lean-action, leanchecker, audit) then paper job (Tectonic + checks) |
