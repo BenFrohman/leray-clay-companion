@@ -1,0 +1,224 @@
+[
+ {
+  "id": "formula",
+  "name": "leray_symbol_formula",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_formula}: $P_k=I-\\Pi_k$."
+  ]
+ },
+ {
+  "id": "idem",
+  "name": "leray_symbol_idem",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_idem}: $P_k^2=P_k$."
+  ]
+ },
+ {
+  "id": "idem_all",
+  "name": "leray_symbol_idem_all",
+  "quotes": [
+   "\\lean{leray_symbol_idem_all}: the same for \\emph{every} $k$, including $k=0$."
+  ]
+ },
+ {
+  "id": "symm",
+  "name": "leray_symbol_symm",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_symm}: $P_k^{\\mathsf T}=P_k$."
+  ]
+ },
+ {
+  "id": "press_eq",
+  "name": "pressure_symbol_eq_one_sub_leray",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{pressure_symbol_eq_one_sub_leray}: $\\Pi_k=I-P_k$"
+  ]
+ },
+ {
+  "id": "one_add_neg",
+  "name": "leray_symbol_eq_one_add_neg_pressure",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_eq_one_add_neg_pressure}: $P_k=I+(-1)\\,\\Pi_k$"
+  ]
+ },
+ {
+  "id": "press_idem",
+  "name": "pressure_symbol_idem",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{pressure_symbol_idem}: $\\Pi_k^2=\\Pi_k$."
+  ]
+ },
+ {
+  "id": "orth",
+  "name": "leray_pressure_symbol_orthogonal",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_pressure_symbol_orthogonal}: $P_k\\Pi_k=0$."
+  ]
+ },
+ {
+  "id": "scaling",
+  "name": "leray_symbol_integral_scaling",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_integral_scaling}: $|k|^2P_k=|k|^2I-kk^{\\mathsf T}$ (integral entries when $k\\in\\mathbb{Z}^3$)."
+  ]
+ },
+ {
+  "id": "cross_left",
+  "name": "cross_leray_symbol",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{cross_leray_symbol}: $[k]_\\times P_k=[k]_\\times$."
+  ]
+ },
+ {
+  "id": "cross_right",
+  "name": "leray_symbol_cross",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_cross}: $P_k[k]_\\times=[k]_\\times$."
+  ]
+ },
+ {
+  "id": "commutes_laplacian",
+  "name": "leray_symbol_commutes_laplacian",
+  "quotes": [
+   "\\lean{leray_symbol_commutes_laplacian}: in particular with the symbol $-|k|^2I$ of $\\Delta$, for every $k$."
+  ]
+ },
+ {
+  "id": "zero_mode",
+  "name": "leray_symbol_zero_mode",
+  "quotes": [
+   "\\lean{leray_symbol_zero_mode}: $P_0=I$."
+  ]
+ },
+ {
+  "id": "pressure_zero",
+  "name": "pressure_symbol_zero_mode",
+  "quotes": [
+   "\\lean{pressure_symbol_zero_mode}: $I-P_0=0$."
+  ]
+ },
+ {
+  "id": "idem_int",
+  "name": "leray_symbol_idem_int",
+  "quotes": [
+   "\\lean{leray_symbol_idem_int}: the same for every integer mode $k\\in\\mathbb{Z}^3\\setminus\\{0\\}$."
+  ]
+ },
+ {
+  "id": "scaling_int",
+  "name": "leray_symbol_integral_scaling_int",
+  "quotes": [
+   "\\lean{leray_symbol_integral_scaling_int}: the integer-mode form."
+  ]
+ },
+ {
+  "id": "kills",
+  "name": "leray_symbol_kills_gradient",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_kills_gradient}: $P_kk=0$."
+  ]
+ },
+ {
+  "id": "fixes",
+  "name": "leray_symbol_fixes_divfree",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_fixes_divfree}: if $k\\cdot w=0$ then $P_kw=w$."
+  ]
+ },
+ {
+  "id": "range",
+  "name": "leray_symbol_range_divfree",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_range_divfree}: $k\\cdot(P_kw)=0$ for every $w$."
+  ]
+ },
+ {
+  "id": "ker",
+  "name": "leray_symbol_ker",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_ker}: $P_kw=0$ if and only if $w=\\dfrac{k\\cdot w}{|k|^2}\\,k$."
+  ]
+ },
+ {
+  "id": "eigenvalues",
+  "name": "leray_symbol_eigenvalues",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "every eigenvalue of $P_k$ in $\\mathbb{Q}$ is $0$ or $1$"
+  ]
+ },
+ {
+  "id": "eig_zero",
+  "name": "leray_symbol_has_eigenvalue_zero",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "both $0$ and $1$ occur"
+  ]
+ },
+ {
+  "id": "eig_one",
+  "name": "leray_symbol_has_eigenvalue_one",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "both $0$ and $1$ occur"
+  ]
+ },
+ {
+  "id": "spectrum",
+  "name": "leray_symbol_spectrum",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{leray_symbol_spectrum}: every eigenvalue of $P_k$ in $\\mathbb{Q}$ is $0$ or $1$, and both $0$ and $1$ occur"
+  ]
+ },
+ {
+  "id": "commutes_scalar",
+  "name": "leray_symbol_commutes_scalar",
+  "quotes": [
+   "\\lean{leray_symbol_commutes_scalar}: $P_k$ commutes with every scalar multiple $cI$ of the identity."
+  ]
+ },
+ {
+  "id": "cross_vec",
+  "name": "cross_leray_symbol_vec",
+  "quotes": [
+   "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+   "\\lean{cross_leray_symbol_vec}: $k\\times(P_kw)=k\\times w$ and $P_k(k\\times w)=k\\times w$."
+  ]
+ },
+ {
+  "id": "cross_self",
+  "name": "cross_self_eq_zero",
+  "quotes": [
+   "\\lean{cross_self_eq_zero}: $k\\times k=0$ ($\\operatorname{curl}\\nabla=0$)."
+  ]
+ },
+ {
+  "id": "dot_cross",
+  "name": "dot_cross_self_eq_zero",
+  "quotes": [
+   "\\lean{dot_cross_self_eq_zero}: $k\\cdot(k\\times w)=0$ ($\\operatorname{div}\\operatorname{curl}=0$)."
+  ]
+ },
+ {
+  "id": "crossmat",
+  "name": "crossMat_mulVec",
+  "quotes": [
+   "\\lean{crossMat_mulVec}: $[k]_\\times w=k\\times w$."
+  ]
+ }
+]
