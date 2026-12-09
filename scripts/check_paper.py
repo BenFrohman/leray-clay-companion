@@ -64,8 +64,8 @@ check("PDF footer shows CC-BY-4.0", "CC-BY-4.0" in pdftext and "Apache" not in p
 check("Labelled expository, nothing new claimed", "Expository note" in tex and "Nothing new is claimed" in tex)
 check("Grok disclosure present", "Grok AI assisted with drafting and review" in tex and "not a co-author" in tex)
 
-# 9. DOI placeholder empty
-check(r"DOI placeholder \paperdoi empty", bool(re.search(r"\\renewcommand\{\\paperdoi\}\{\}", tex)))
+# 9. Reserved Zenodo DOI
+check(r"Reserved DOI \paperdoi{10.5281/zenodo.25005381}", r"\renewcommand{\paperdoi}{10.5281/zenodo.25005381}" in tex)
 
 # 10. Pressure identity has equals signs
 check("Pressure identity with equals signs",

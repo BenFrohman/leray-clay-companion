@@ -80,7 +80,7 @@ def IsEig (A : Mat) (c : Rat) : Prop := ∃ w : Vec, w ≠ vzero ∧ mvec A w = 
 
 /-- Paper statement for `leray_symbol_formula`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_formula}: $P_k=I-\Pi_k$."
@@ -91,7 +91,7 @@ def paper_claim_formula : Prop :=
 
 /-- Paper statement for `leray_symbol_idem`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_idem}: $P_k^2=P_k$."
@@ -102,7 +102,7 @@ def paper_claim_idem : Prop :=
 
 /-- Paper statement for `leray_symbol_idem_all`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{leray_symbol_idem_all}: the same for \emph{every} $k$, including $k=0$."
 -/
@@ -112,7 +112,7 @@ def paper_claim_idem_all : Prop :=
 
 /-- Paper statement for `leray_symbol_symm`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_symm}: $P_k^{\mathsf T}=P_k$."
@@ -123,7 +123,7 @@ def paper_claim_symm : Prop :=
 
 /-- Paper statement for `pressure_symbol_eq_one_sub_leray`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{pressure_symbol_eq_one_sub_leray}: $\Pi_k=I-P_k$"
@@ -134,7 +134,7 @@ def paper_claim_press_eq : Prop :=
 
 /-- Paper statement for `leray_symbol_eq_one_add_neg_pressure`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_eq_one_add_neg_pressure}: $P_k=I+(-1)\,\Pi_k$"
@@ -145,7 +145,7 @@ def paper_claim_one_add_neg : Prop :=
 
 /-- Paper statement for `pressure_symbol_idem`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{pressure_symbol_idem}: $\Pi_k^2=\Pi_k$."
@@ -156,7 +156,7 @@ def paper_claim_press_idem : Prop :=
 
 /-- Paper statement for `leray_pressure_symbol_orthogonal`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_pressure_symbol_orthogonal}: $P_k\Pi_k=0$."
@@ -167,7 +167,7 @@ def paper_claim_orth : Prop :=
 
 /-- Paper statement for `leray_symbol_integral_scaling`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_integral_scaling}: $|k|^2P_k=|k|^2I-kk^{\mathsf T}$ (integral entries when $k\in\mathbb{Z}^3$)."
@@ -178,7 +178,7 @@ def paper_claim_scaling : Prop :=
 
 /-- Paper statement for `cross_leray_symbol`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{cross_leray_symbol}: $[k]_\times P_k=[k]_\times$."
@@ -189,7 +189,7 @@ def paper_claim_cross_left : Prop :=
 
 /-- Paper statement for `leray_symbol_cross`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_cross}: $P_k[k]_\times=[k]_\times$."
@@ -200,7 +200,7 @@ def paper_claim_cross_right : Prop :=
 
 /-- Paper statement for `leray_symbol_commutes_laplacian`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{leray_symbol_commutes_laplacian}: in particular with the symbol $-|k|^2I$ of $\Delta$, for every $k$."
 -/
@@ -210,7 +210,7 @@ def paper_claim_commutes_laplacian : Prop :=
 
 /-- Paper statement for `leray_symbol_zero_mode`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{leray_symbol_zero_mode}: $P_0=I$."
 -/
@@ -219,7 +219,7 @@ def paper_claim_zero_mode : Prop :=
 
 /-- Paper statement for `pressure_symbol_zero_mode`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{pressure_symbol_zero_mode}: $I-P_0=0$."
 -/
@@ -228,7 +228,7 @@ def paper_claim_pressure_zero : Prop :=
 
 /-- Paper statement for `leray_symbol_idem_int`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{leray_symbol_idem_int}: the same for every integer mode $k\in\mathbb{Z}^3\setminus\{0\}$."
 -/
@@ -239,7 +239,7 @@ def paper_claim_idem_int : Prop :=
 
 /-- Paper statement for `leray_symbol_integral_scaling_int`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{leray_symbol_integral_scaling_int}: the integer-mode form."
 -/
@@ -251,7 +251,7 @@ def paper_claim_scaling_int : Prop :=
 
 /-- Paper statement for `leray_symbol_kills_gradient`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_kills_gradient}: $P_kk=0$."
@@ -262,7 +262,7 @@ def paper_claim_kills : Prop :=
 
 /-- Paper statement for `leray_symbol_fixes_divfree`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_fixes_divfree}: if $k\cdot w=0$ then $P_kw=w$."
@@ -273,7 +273,7 @@ def paper_claim_fixes : Prop :=
 
 /-- Paper statement for `leray_symbol_range_divfree`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_range_divfree}: $k\cdot(P_kw)=0$ for every $w$."
@@ -284,7 +284,7 @@ def paper_claim_range : Prop :=
 
 /-- Paper statement for `leray_symbol_ker`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_ker}: $P_kw=0$ if and only if $w=\dfrac{k\cdot w}{|k|^2}\,k$."
@@ -295,7 +295,7 @@ def paper_claim_ker : Prop :=
 
 /-- Paper statement for `leray_symbol_eigenvalues`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "every eigenvalue of $P_k$ in $\mathbb{Q}$ is $0$ or $1$"
@@ -305,7 +305,7 @@ def paper_claim_eigenvalues : Prop :=
 
 /-- Paper statement for `leray_symbol_has_eigenvalue_zero`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "both $0$ and $1$ occur"
@@ -315,7 +315,7 @@ def paper_claim_eig_zero : Prop :=
 
 /-- Paper statement for `leray_symbol_has_eigenvalue_one`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "both $0$ and $1$ occur"
@@ -325,7 +325,7 @@ def paper_claim_eig_one : Prop :=
 
 /-- Paper statement for `leray_symbol_spectrum`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{leray_symbol_spectrum}: every eigenvalue of $P_k$ in $\mathbb{Q}$ is $0$ or $1$, and both $0$ and $1$ occur"
@@ -336,7 +336,7 @@ def paper_claim_spectrum : Prop :=
 
 /-- Paper statement for `leray_symbol_commutes_scalar`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{leray_symbol_commutes_scalar}: $P_k$ commutes with every scalar multiple $cI$ of the identity."
 -/
@@ -345,7 +345,7 @@ def paper_claim_commutes_scalar : Prop :=
 
 /-- Paper statement for `cross_leray_symbol_vec`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "Unless stated otherwise $k\neq0$ (hypothesis \lean{NonzeroMode})."
 @quote: "\lean{cross_leray_symbol_vec}: $k\times(P_kw)=k\times w$ and $P_k(k\times w)=k\times w$."
@@ -356,7 +356,7 @@ def paper_claim_cross_vec : Prop :=
 
 /-- Paper statement for `cross_self_eq_zero`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{cross_self_eq_zero}: $k\times k=0$ ($\operatorname{curl}\nabla=0$)."
 -/
@@ -365,7 +365,7 @@ def paper_claim_cross_self : Prop :=
 
 /-- Paper statement for `dot_cross_self_eq_zero`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{dot_cross_self_eq_zero}: $k\cdot(k\times w)=0$ ($\operatorname{div}\operatorname{curl}=0$)."
 -/
@@ -374,7 +374,7 @@ def paper_claim_dot_cross : Prop :=
 
 /-- Paper statement for `crossMat_mulVec`.
 @paper: paper/leray-clay-companion.tex
-@sha256: f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323
+@sha256: f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576
 @section: Section 3 (What is Lean-checked), The formal theorem statements
 @quote: "\lean{crossMat_mulVec}: $[k]_\times w=k\times w$."
 -/

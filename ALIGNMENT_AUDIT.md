@@ -2,7 +2,7 @@
 
 Author: Benjamin Stanley Frohman. Scope: every theorem that Section 3 ("What is Lean-checked", subsection "The formal theorem statements") of `paper/leray-clay-companion.tex` states as Lean-checked.
 
-* Paper: `paper/leray-clay-companion.tex`, sha256 `f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323`.
+* Paper: `paper/leray-clay-companion.tex`, sha256 `f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576`.
 * Method: for each statement, `LerayClay/Semantics.lean` holds an independent transcription of the paper's quoted words (`paper_claim_<id>`, core vocabulary only), the exact type of the built Lean theorem (`formal_claim_<id>`), and a kernel-checked equivalence between them. `scripts/verify-lock.sh` additionally fails if a theorem listed in Section 3 has no entry, if a quote is not verbatim in the paper, or if any hash differs.
 * Result: **29 of 29 statements match their built theorems exactly; 0 mismatches; no statement was weakened or edited.** Every `\lean{}` name in the paper exists in the build (`scripts/check_paper.py`), and the 8 auxiliary lemmas named but not stated in the paper (`normSq_eq_zero_iff`, `normSq_ne_zero`, `invNormSq_spec`, `nonzeroMode_of_int`, `mulVec_smul`, `mulVec_mul`, `sq_nonneg'`, `mul_self_eq_zero'`) are name-checked and axiom-audited.
 * Hypotheses: each conditional statement keeps its hypothesis explicit on both sides (`k ≠ 0`, `k · w = 0`, `(a,b,c) ≠ (0,0,0)`).

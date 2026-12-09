@@ -28,10 +28,10 @@
   ],
   "paper": {
     "path": "paper/leray-clay-companion.tex",
-    "sha256": "f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323",
+    "sha256": "f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576",
     "section": "Section 3 (What is Lean-checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "69964cce29192913cda794e48f9bb78dd178f711da457b041a03bc56e23798c0",
+  "transcriptionRegionSha256": "6a8a1d0e99b0448481f33cd83aa5eeea0e22481bb379286ef218252d434c3ac6",
   "entries": [
     {
       "id": "formula",
