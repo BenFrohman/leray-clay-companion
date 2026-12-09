@@ -4,8 +4,22 @@
   "toolchain": "leanprover/lean4:v4.28.0",
   "semantics": "LerayClay/Semantics.lean",
   "approval": {
-    "status": "PENDING AUTHOR APPROVAL",
-    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+    "status": "APPROVED",
+    "approvedBy": "Frohman, Benjamin Stanley",
+    "orcid": "0009-0006-7068-3718",
+    "basis": "standing approval rule",
+    "quotes": [
+      {
+        "date": "2026-11-24 3:31 AM CT",
+        "quote": "if the statments match and the matching statement typechecked/machine checked through the lean kernel as passing then i approve, merge it"
+      },
+      {
+        "date": "2026-11-24",
+        "quote": "the final call is leans kernel"
+      }
+    ],
+    "condition_checked": "All 29 lock entries: the quoted paper statement matches the Lean theorem (kernel-checked correspondence), and the official kernel-certificate and truth-gate runs are green on merge a24e0f0 (kernel-certificate 48271329650, truth-gate 48271326949), 0 sorry, 0 sorryAx, axioms only propext, Classical.choice, Quot.sound.",
+    "note": "Recorded under the author's standing rule: approval applies only to items whose Lean statement matches the paper exactly and passed the official kernel run."
   },
   "standard_axioms": [
     "propext",
@@ -14,10 +28,10 @@
   ],
   "paper": {
     "path": "paper/leray-clay-companion.tex",
-    "sha256": "f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323",
+    "sha256": "f792fd95b25ca01a1a3412b18722b567f990cfea75218c8607b556bcb2077576",
     "section": "Section 3 (What is Lean-checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "69964cce29192913cda794e48f9bb78dd178f711da457b041a03bc56e23798c0",
+  "transcriptionRegionSha256": "6a8a1d0e99b0448481f33cd83aa5eeea0e22481bb379286ef218252d434c3ac6",
   "entries": [
     {
       "id": "formula",

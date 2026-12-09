@@ -9,6 +9,7 @@
 [![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue)](LICENSE)
 [![Paper: CC BY 4.0](https://img.shields.io/badge/paper-CC%20BY%204.0-lightgrey)](LICENSE-CC-BY-4.0)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--7068--3718-a6ce39)](https://orcid.org/0009-0006-7068-3718)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25005381.svg)](https://doi.org/10.5281/zenodo.25005381)
 
 
 **Author:** Benjamin Stanley Frohman — ORCID [0009-0006-7068-3718](https://orcid.org/0009-0006-7068-3718)
@@ -16,7 +17,7 @@
 **Status:** Expository note. All results are classical; **nothing new is claimed**, and no statement here resolves, or claims progress on, the Clay Millennium Prize Problem.
 **Lean status:** Lean-checked symbol identities: **closed and proven unconditionally** (37 theorems, 0 `sorry`, standard axioms only); **analytic content: classical, cited** (not proved, not formalised).
 **Licences:** code (Lean package, scripts, CI) is Apache-2.0 ([`LICENSE`](LICENSE)); the paper and its bibliography are CC-BY-4.0 ([`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0)). See [`NOTICE`](NOTICE).
-**DOI:** Zenodo DOI to be reserved (the placeholder macro `\paperdoi` in the LaTeX source is left empty).
+**DOI:** [10.5281/zenodo.25005381](https://doi.org/10.5281/zenodo.25005381) (Zenodo, reserved; concept [25005380](https://zenodo.org/records/25005380)).
 
 ## What this is
 
@@ -65,7 +66,7 @@ scripts/check_axioms.sh         # build + no-sorry/no-axiom scan + #print axioms
 
 ## Truth Gate (paper ↔ Lean)
 
-Every theorem that Section 3 of the paper states as Lean-checked has its own lock entry in [`LerayClay/Semantics.lean`](LerayClay/Semantics.lean) (29 entries): an independent transcription of the paper's quoted statement (`paper_claim_<id>`, written in core vocabulary only), the statement of the Lean theorem (`formal_claim_<id>`), a proved equivalence between them (`intended_correspondence_<id>`) and a public theorem obtained only through it. `scripts/verify-lock.sh` and the `truth-gate` workflow check this and the hashes in [`truth-gate.lock.json`](truth-gate.lock.json). See [`TRUTH_GATE.md`](TRUTH_GATE.md).
+Every theorem that Section 3 of the paper states as Lean-checked has its own lock entry in [`LerayClay/Semantics.lean`](LerayClay/Semantics.lean) (29 entries): an independent transcription of the paper's quoted statement (`paper_claim_<id>`, written in core vocabulary only), the statement of the Lean theorem (`formal_claim_<id>`), a proved equivalence between them (`intended_correspondence_<id>`) and a public theorem obtained only through it. The 29 transcriptions are **approved** under the author's standing rule of Nov 24, 2026 ("if the statments match and the matching statement typechecked/machine checked through the lean kernel as passing then i approve, merge it"): all 29 match and passed the official kernel run (see `TRUTH_GATE.md`). `scripts/verify-lock.sh` and the `truth-gate` workflow check this and the hashes in [`truth-gate.lock.json`](truth-gate.lock.json). See [`TRUTH_GATE.md`](TRUTH_GATE.md).
 
 ## Reproducibility
 
