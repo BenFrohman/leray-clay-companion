@@ -97,23 +97,35 @@ mcount = re.search(r"package contains (\d+) theorems", tex)
 check("Theorem count stated in paper equals audited count", bool(mcount) and int(mcount.group(1)) == len(audited) ,
       f"paper={mcount.group(1) if mcount else None}, audit={len(audited)}")
 
-# 12. Onsager section: attributions, preprint labels, hydrostatic statement
+# 12. Onsager section: reconciled with Ben's final text + verified corrections
 ons = tex[tex.index(r"\subsection{Onsager's conjecture and its extensions}"):tex.index(r"\subsection{A geometric remark}")]
+check("Onsager: first sentence uses alpha<1/3 (not <=1/3) for non-conservation",
+      r"non-conservation is possible for $\alpha<1/3$" in ons and r"\alpha\le 1/3" not in ons and r"\alpha\leq1/3" not in ons)
 check("Onsager: 1/5^- attributed to Isett and BDIS (C_t C^alpha)",
-      re.search(r"1/5\^-\$ in the class \$C_tC_x\^\\alpha\$ \(Isett~\\cite\{Isett2017\}; Buckmaster--De Lellis--Isett--Sz\\'ekelyhidi~\\cite\{BDIS2015\}\)", ons.replace("é", r"\'e")) is not None or
-      (r"\cite{Isett2017}" in ons and r"\cite{BDIS2015}" in ons))
+      r"$1/5^-$ in $C_tC_x^\alpha$ (Isett~\cite{Isett2017}; Buckmaster--De Lellis--Isett--Székelyhidi~\cite{BDIS2015})" in ons)
 check("Onsager: 1/3^- in L^1_t C^alpha attributed to BDS (CPAM 2016)",
-      r"$1/3^-$ in the class $L^1_tC_x^\alpha$ (Buckmaster--De Lellis--Székelyhidi~\cite{BDS2016})" in ons)
-check("Onsager: endpoint 1/3 stated open", "remains open" in ons and "endpoint" in ons)
-check("Onsager: hydrostatic theorem uses L^4 B^alpha_{4,infty}, alpha>1/2, sufficient only",
-      r"L^4((0,T);B^\alpha_{4,\infty}(\mathbb{T}^3))" in ons and r"\alpha>1/2" in ons and "sufficient for conservation" in ons)
-check("Onsager: Du--Li--Ye and Lu--Lu--Zhu marked as preprints",
-      "Du--Li--Ye (preprint)" in ons and "(preprint)" in ons.split("Stochastic")[1].split("\\item")[0])
-check("Onsager: second SQG conjecture flagged as not settled", "not settled" in ons)
-check("Onsager: Navier--Stokes non-uniqueness has no bearing on Statement (B)", "says nothing about Clay Statement~(B)" in ons)
-bib = (ROOT / "paper" / "refs.bib").read_text(encoding="utf-8")
+      r"$1/3^-$ in $L^1_tC_x^\alpha$ (Buckmaster--De Lellis--Székelyhidi~\cite{BDS2016})" in ons)
+check("Onsager: endpoint 1/3 stated open", "The endpoint $\\alpha=1/3$ itself remains open" in ons)
+check("Onsager: hydrostatic theorem uses L^4_t B^alpha_{4,infty}, alpha>1/2, type I, sufficient only",
+      r"L^4_tB^\alpha_{4,\infty}" in ons and r"\alpha>1/2" in ons and "sufficient condition" in ons and "type~I" in ons)
+check("Onsager: hydrostatic flexible side open (final text sentence)",
+      "no matching construction of non-conservative solutions near the threshold $1/2$ is known" in ons
+      and "three of the four extensions are settled on the flexible side; the hydrostatic case remains open on the flexible side" in ons)
+check("Onsager: Du--Li--Ye and Lu--Lu--Zhu marked as arXiv preprints",
+      "arXiv preprint of Du--Li--Ye" in ons and r"arXiv preprint~\cite{LuLuZhu2025}" in ons)
+check("Onsager: Dai--Giri--Radu theta in C^0_t C^{0-}_x, compact support in time, Nash + linear decoupling",
+      r"$\theta\in C^0_tC^{0-}_x$ with compact support in time that violate Hamiltonian conservation" in ons
+      and "Nash iteration combined with linear decoupling" in ons and "Newton--Nash" not in ons)
+check("Onsager: second SQG Onsager-type conjecture (int F(theta) at 1/3) open",
+      r"A second Onsager-type conjecture for SQG (conservation of $\textstyle\int F(\theta)$ at exponent $1/3$) remains open" in ons)
+check("Onsager: stochastic strict pathwise inequality incl. martingale and noise-trace terms",
+      "strict pathwise energy inequality (including the martingale and noise-trace terms)" in ons)
+check("Onsager: closing -- none addresses smooth viscous NS; Buckmaster--Vicol says nothing about Clay (B)",
+      "None of these results addresses the regularity of smooth solutions of the viscous Navier--Stokes equations" in ons
+      and "this non-uniqueness says nothing about Clay Statement~(B)" in ons)
 need = ["Onsager1949","Eyink1994","CET1994","CCFS2008","Isett2018","Isett2017","BDIS2015","BDS2016","BDSV2019",
         "GiriRadu2024","DuLiYe2025","IsettLooi2026","DaiGiriRadu2026","LuLuZhu2025","BMT2023","BuckmasterVicol2019"]
+bib = (ROOT / "paper" / "refs.bib").read_text(encoding="utf-8")
 check("All Onsager bib entries present and cited",
       all(("{"+k+",") in bib and ("{"+k+"}" in tex or ","+k+"}" in tex or "{"+k+"," in tex) for k in need))
 
