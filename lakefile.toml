@@ -1,0 +1,8 @@
+# Author: Benjamin Stanley Frohman
+# SPDX-License-Identifier: Apache-2.0
+name = "LerayClay"
+version = "0.1.0"
+defaultTargets = ["LerayClay"]
+
+[[lean_lib]]
+name = "LerayClay"

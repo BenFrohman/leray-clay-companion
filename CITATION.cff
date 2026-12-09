@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+type: article
+title: "The Leray–Helmholtz Projection and the Clay Navier–Stokes Problem on 𝕋³: An Expository Companion Note"
+authors:
+  - family-names: "Frohman"
+    given-names: "Benjamin Stanley"
+    alias: "X.com : Investor0x / Bit21"
+    orcid: "https://orcid.org/0009-0006-7068-3718"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+abstract: "Expository companion note on the spectral properties of the Leray–Helmholtz projection on the torus and on the Clay Millennium Prize Problem for the Navier–Stokes equations, quoting Fefferman's official problem description verbatim, with background on Onsager's conjecture and its extensions. The finite Fourier-symbol identities of the projection (37 theorems, 0 sorry, standard axioms only) are machine-checked in the Lean 4 package LerayClay; all analytic content is classical and cited. All results are classical; nothing new is claimed."
+comment: "Paper: CC-BY-4.0 (LICENSE-CC-BY-4.0). Code (Lean package, scripts, CI): Apache-2.0 (LICENSE). Grok AI assisted with drafting and review; it is not a co-author."
+keywords:
+  - Navier–Stokes equations
+  - Leray–Helmholtz projection
+  - Clay Millennium Prize Problem
+  - Onsager conjecture
+  - Lean 4
+  - expository

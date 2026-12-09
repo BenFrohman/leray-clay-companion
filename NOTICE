@@ -1,0 +1,14 @@
+LerayClay-companion
+Copyright 2026 Benjamin Stanley Frohman
+
+This product includes original work by Benjamin Stanley Frohman
+(ORCID https://orcid.org/0009-0006-7068-3718).
+
+ * Code (Lean package `LerayClay`, scripts, CI configuration): Apache License,
+   Version 2.0 (see LICENSE).
+ * Paper (paper/leray-clay-companion.tex, its PDF and paper/refs.bib):
+   Creative Commons Attribution 4.0 International (see LICENSE-CC-BY-4.0).
+   The shared LaTeX template paper/frohman-paper.sty is the author's own and is
+   covered by Apache-2.0.
+
+Grok AI assisted with drafting and review; it is not a co-author.

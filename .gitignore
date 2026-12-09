@@ -1,0 +1,13 @@
+# Author: Benjamin Stanley Frohman
+# LaTeX intermediates
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.xdv
+# Lean build
+.lake/
+lean-audit/
+# Local source material (third-party PDFs and renders), never committed
+sources/

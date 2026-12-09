@@ -1,0 +1,86 @@
+# Author: Benjamin Stanley Frohman
+# SPDX-License-Identifier: Apache-2.0
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    name: Lean build, no-sorry / no-axiom scan, axiom audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build with lake (lean-action) and re-check the kernel environment
+        uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
+          lint: false
+          leanchecker: true
+          use-mathlib-cache: false
+
+      - name: Axiom audit (scripts/check_axioms.sh)
+        run: scripts/check_axioms.sh
+
+      - name: Upload audit output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lean-audit
+          path: lean-audit/
+          if-no-files-found: error
+
+  paper:
+    name: Build PDF (XeLaTeX via Tectonic) and run checks
+    needs: lean
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download Lean audit output
+        uses: actions/download-artifact@v4
+        with:
+          name: lean-audit
+          path: lean-audit
+
+      - name: Install fonts and poppler
+        run: sudo apt-get update && sudo apt-get install -y fonts-dejavu-core poppler-utils
+
+      - name: Set up Tectonic
+        uses: wtfjoke/setup-tectonic@v3
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build paper (Tectonic = XeTeX engine, runs BibTeX as needed)
+        working-directory: paper
+        run: tectonic -k --print leray-clay-companion.tex
+
+      - name: Fail on LaTeX errors or undefined references
+        working-directory: paper
+        run: |
+          if grep -nE '^!' leray-clay-companion.log; then echo "::error::LaTeX errors found"; exit 1; fi
+          if grep -nE '(Reference|Citation) .* undefined|There were undefined' leray-clay-companion.log; then
+            echo "::error::Undefined references/citations"; exit 1
+          fi
+
+      - name: Run paper checks (includes Lean-name linkage)
+        run: python3 scripts/check_paper.py
+
+      - name: Upload PDF
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: leray-clay-companion-pdf
+          path: paper/leray-clay-companion.pdf
+          if-no-files-found: error
