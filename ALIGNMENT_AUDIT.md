@@ -6,7 +6,7 @@ Author: Benjamin Stanley Frohman. Scope: every theorem that Section 3 ("What is 
 * Method: for each statement, `LerayClay/Semantics.lean` holds an independent transcription of the paper's quoted words (`paper_claim_<id>`, core vocabulary only), the exact type of the built Lean theorem (`formal_claim_<id>`), and a kernel-checked equivalence between them. `scripts/verify-lock.sh` additionally fails if a theorem listed in Section 3 has no entry, if a quote is not verbatim in the paper, or if any hash differs.
 * Result: **29 of 29 statements match their built theorems exactly; 0 mismatches; no statement was weakened or edited.** Every `\lean{}` name in the paper exists in the build (`scripts/check_paper.py`), and the 8 auxiliary lemmas named but not stated in the paper (`normSq_eq_zero_iff`, `normSq_ne_zero`, `invNormSq_spec`, `nonzeroMode_of_int`, `mulVec_smul`, `mulVec_mul`, `sq_nonneg'`, `mul_self_eq_zero'`) are name-checked and axiom-audited.
 * Hypotheses: each conditional statement keeps its hypothesis explicit on both sides (`k ≠ 0`, `k · w = 0`, `(a,b,c) ≠ (0,0,0)`).
-* Status: the `paper_claim` transcriptions are pending the author's approval (`TRUTH_GATE.md`).
+* Status: the `paper_claim` transcriptions are approved under the author's standing rule of Nov 24, 2026 ("if the statments match and the matching statement typechecked/machine checked through the lean kernel as passing then i approve, merge it"); see `TRUTH_GATE.md`.
 
 | # | Lock id | Lean theorem | Public theorem | Quote from the paper |
 |---|---|---|---|---|

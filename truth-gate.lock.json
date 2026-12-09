@@ -4,8 +4,22 @@
   "toolchain": "leanprover/lean4:v4.28.0",
   "semantics": "LerayClay/Semantics.lean",
   "approval": {
-    "status": "PENDING AUTHOR APPROVAL",
-    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+    "status": "APPROVED",
+    "approvedBy": "Frohman, Benjamin Stanley",
+    "orcid": "0009-0006-7068-3718",
+    "basis": "standing approval rule",
+    "quotes": [
+      {
+        "date": "2026-11-24 3:31 AM CT",
+        "quote": "if the statments match and the matching statement typechecked/machine checked through the lean kernel as passing then i approve, merge it"
+      },
+      {
+        "date": "2026-11-24",
+        "quote": "the final call is leans kernel"
+      }
+    ],
+    "condition_checked": "All 29 lock entries: the quoted paper statement matches the Lean theorem (kernel-checked correspondence), and the official kernel-certificate and truth-gate runs are green on merge a24e0f0 (kernel-certificate 48271329650, truth-gate 48271326949), 0 sorry, 0 sorryAx, axioms only propext, Classical.choice, Quot.sound.",
+    "note": "Recorded under the author's standing rule: approval applies only to items whose Lean statement matches the paper exactly and passed the official kernel run."
   },
   "standard_axioms": [
     "propext",

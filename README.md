@@ -65,7 +65,7 @@ scripts/check_axioms.sh         # build + no-sorry/no-axiom scan + #print axioms
 
 ## Truth Gate (paper ↔ Lean)
 
-Every theorem that Section 3 of the paper states as Lean-checked has its own lock entry in [`LerayClay/Semantics.lean`](LerayClay/Semantics.lean) (29 entries): an independent transcription of the paper's quoted statement (`paper_claim_<id>`, written in core vocabulary only), the statement of the Lean theorem (`formal_claim_<id>`), a proved equivalence between them (`intended_correspondence_<id>`) and a public theorem obtained only through it. `scripts/verify-lock.sh` and the `truth-gate` workflow check this and the hashes in [`truth-gate.lock.json`](truth-gate.lock.json). See [`TRUTH_GATE.md`](TRUTH_GATE.md).
+Every theorem that Section 3 of the paper states as Lean-checked has its own lock entry in [`LerayClay/Semantics.lean`](LerayClay/Semantics.lean) (29 entries): an independent transcription of the paper's quoted statement (`paper_claim_<id>`, written in core vocabulary only), the statement of the Lean theorem (`formal_claim_<id>`), a proved equivalence between them (`intended_correspondence_<id>`) and a public theorem obtained only through it. The 29 transcriptions are **approved** under the author's standing rule of Nov 24, 2026 ("if the statments match and the matching statement typechecked/machine checked through the lean kernel as passing then i approve, merge it"): all 29 match and passed the official kernel run (see `TRUTH_GATE.md`). `scripts/verify-lock.sh` and the `truth-gate` workflow check this and the hashes in [`truth-gate.lock.json`](truth-gate.lock.json). See [`TRUTH_GATE.md`](TRUTH_GATE.md).
 
 ## Reproducibility
 

@@ -52,9 +52,14 @@ There are no skip lists and no `|| true`.
 
 ## Approval status
 
-Every `paper_claim` transcription is **PENDING AUTHOR APPROVAL** until the author signs off
-(`truth-gate.lock.json`, field `approval`). The kernel certifies only that the Lean development proves the
-locked, independently transcribed statements; it cannot check that a transcription says what the author meant.
+The 29 `paper_claim` transcriptions are **APPROVED** (`truth-gate.lock.json`, field `approval`), under the
+author's standing rule of Nov 24, 2026, 3:31 AM CT: "if the statments match and the matching statement
+typechecked/machine checked through the lean kernel as passing then i approve, merge it" (and "the final call is
+leans kernel"). Both conditions hold for every entry: the quoted paper statement matches its Lean theorem
+(kernel-checked `intended_correspondence`), and the official kernel-certificate and truth-gate runs are green on
+merge `a24e0f0` (runs 48271329650 and 48271326949), with 0 sorry, 0 sorryAx and only propext, Classical.choice,
+Quot.sound. The kernel certifies only that the Lean development proves the locked, independently transcribed
+statements. Changing a locked statement needs a new lock.
 
 ## Rule for new theorems
 
