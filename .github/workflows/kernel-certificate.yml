@@ -1,0 +1,107 @@
+# Author: Benjamin Stanley Frohman
+# SPDX-License-Identifier: Apache-2.0
+name: kernel-certificate
+
+# Official kernel certificate for a commit: full build log, #print axioms audit (standard axioms
+# only, no sorryAx, whole log read), lake-manifest.json and lean-toolchain sha256 (the manifest must be
+# the committed file, unchanged by the build), and a lean4checker replay of every project module.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  certificate:
+    name: Kernel certificate
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CERT: cert
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan (toolchain from lean-toolchain)
+        run: |
+          set -euo pipefail
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          bash elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Record committed manifest and toolchain
+        run: |
+          set -euo pipefail
+          mkdir -p "$CERT"
+          git ls-files --error-unmatch lake-manifest.json lean-toolchain
+          sha256sum lake-manifest.json | tee "$CERT/manifest.committed.sha256"
+          sha256sum lean-toolchain | tee "$CERT/toolchain.sha256"
+
+      - name: lake build (full log)
+        run: |
+          set -euo pipefail
+          lake build -v 2>&1 | tee "$CERT/build.log"
+          if grep -nE "declaration uses 'sorry'|sorryAx|^error" "$CERT/build.log"; then
+            echo "::error::sorry or an error in the build log"
+            exit 1
+          fi
+
+      - name: Manifest must be committed and unchanged by the build
+        run: |
+          set -euo pipefail
+          cp lake-manifest.json "$CERT/lake-manifest.json"
+          sha256sum lake-manifest.json | tee "$CERT/manifest.sha256"
+          git diff --exit-code -- lake-manifest.json lean-toolchain
+          diff <(cut -d' ' -f1 "$CERT/manifest.committed.sha256") <(cut -d' ' -f1 "$CERT/manifest.sha256")
+
+      - name: "#print axioms audit (symbol theorems and Truth Gate public theorems)"
+        run: |
+          set -euo pipefail
+          { lake env lean LerayClay/Audit.lean; lake env lean LerayClay/AuditTruthGate.lean; } 2>&1 | tee "$CERT/axioms.log"
+          python3 scripts/check_axiom_log.py "$CERT/axioms.log" LerayClay/Audit.lean LerayClay/AuditTruthGate.lean | tee "$CERT/axioms.summary.txt"
+
+      - name: lean4checker replay of every project module
+        run: |
+          set -euo pipefail
+          TC=$(cut -d: -f2 lean-toolchain)
+          git clone --depth 1 --branch "$TC" https://github.com/leanprover/lean4checker "$RUNNER_TEMP/lean4checker"
+          diff lean-toolchain "$RUNNER_TEMP/lean4checker/lean-toolchain"
+          (cd "$RUNNER_TEMP/lean4checker" && lake build)
+          echo "lean4checker $(git -C "$RUNNER_TEMP/lean4checker" rev-parse HEAD) ($TC)" | tee "$CERT/leanchecker.log"
+          mapfile -t mods < <(find LerayClay -name '*.lean' | sed 's#\.lean$##; s#/#.#g' | sort)
+          mods+=(LerayClay)
+          [ "${#mods[@]}" -gt 1 ]
+          for m in "${mods[@]}"; do
+            echo "== replay $m" | tee -a "$CERT/leanchecker.log"
+            lake env "$RUNNER_TEMP/lean4checker/.lake/build/bin/lean4checker" "$m" 2>&1 | tee -a "$CERT/leanchecker.log"
+          done
+
+      - name: Write certificate summary
+        run: |
+          set -euo pipefail
+          {
+            echo "repo: $GITHUB_REPOSITORY"
+            echo "commit: $GITHUB_SHA"
+            echo "event: $GITHUB_EVENT_NAME"
+            echo "run: $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+            echo "toolchain: $(cat lean-toolchain)"
+            echo "lean-toolchain sha256: $(cut -d' ' -f1 "$CERT/toolchain.sha256")"
+            echo "lake-manifest.json sha256: $(cut -d' ' -f1 "$CERT/manifest.sha256")"
+            echo "paper/leray-clay-companion.tex sha256: $(sha256sum paper/leray-clay-companion.tex | cut -d' ' -f1)"
+            echo "paper/leray-clay-companion.pdf (committed) sha256: $(sha256sum paper/leray-clay-companion.pdf | cut -d' ' -f1)"
+            echo "truth-gate.lock.json sha256: $(sha256sum truth-gate.lock.json | cut -d' ' -f1)"
+            echo "theorems audited: $(grep -c '^#print axioms' LerayClay/Audit.lean LerayClay/AuditTruthGate.lean | awk -F: '{s+=$2} END{print s}')"
+            echo "sorry in build log: 0 (enforced by the lake build step)"
+            echo "axioms: propext, Classical.choice, Quot.sound only (enforced by the audit step)"
+          } | tee "$CERT/CERTIFICATE.txt"
+
+      - name: Upload certificate
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kernel-certificate-${{ github.sha }}-run${{ github.run_id }}
+          path: cert/
+          if-no-files-found: error

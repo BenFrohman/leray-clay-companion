@@ -1,5 +1,16 @@
 # The Leray–Helmholtz Projection and the Clay Navier–Stokes Problem on 𝕋³: An Expository Companion Note
 
+[![CI](https://github.com/BenFrohman/leray-clay-companion/actions/workflows/paper-ci.yml/badge.svg)](https://github.com/BenFrohman/leray-clay-companion/actions/workflows/paper-ci.yml)
+[![Truth Gate](https://github.com/BenFrohman/leray-clay-companion/actions/workflows/truth-gate.yml/badge.svg)](https://github.com/BenFrohman/leray-clay-companion/actions/workflows/truth-gate.yml)
+[![Kernel certificate](https://github.com/BenFrohman/leray-clay-companion/actions/workflows/kernel-certificate.yml/badge.svg)](https://github.com/BenFrohman/leray-clay-companion/actions/workflows/kernel-certificate.yml)
+![Lean](https://img.shields.io/badge/Lean-v4.28.0-blue)
+![Axioms](https://img.shields.io/badge/axioms-propext%20%7C%20Classical.choice%20%7C%20Quot.sound-informational)
+![sorry](https://img.shields.io/badge/sorry-0-brightgreen)
+[![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue)](LICENSE)
+[![Paper: CC BY 4.0](https://img.shields.io/badge/paper-CC%20BY%204.0-lightgrey)](LICENSE-CC-BY-4.0)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--7068--3718-a6ce39)](https://orcid.org/0009-0006-7068-3718)
+
+
 **Author:** Benjamin Stanley Frohman — ORCID [0009-0006-7068-3718](https://orcid.org/0009-0006-7068-3718)
 **Contact:** X.com [@Investor0x](https://x.com/Investor0x) / Bit21
 **Status:** Expository note. All results are classical; **nothing new is claimed**, and no statement here resolves, or claims progress on, the Clay Millennium Prize Problem.
@@ -52,6 +63,23 @@ lake build                      # builds the package
 scripts/check_axioms.sh         # build + no-sorry/no-axiom scan + #print axioms audit
 ```
 
+## Truth Gate (paper ↔ Lean)
+
+Every theorem that Section 3 of the paper states as Lean-checked has its own lock entry in [`LerayClay/Semantics.lean`](LerayClay/Semantics.lean) (29 entries): an independent transcription of the paper's quoted statement (`paper_claim_<id>`, written in core vocabulary only), the statement of the Lean theorem (`formal_claim_<id>`), a proved equivalence between them (`intended_correspondence_<id>`) and a public theorem obtained only through it. `scripts/verify-lock.sh` and the `truth-gate` workflow check this and the hashes in [`truth-gate.lock.json`](truth-gate.lock.json). See [`TRUTH_GATE.md`](TRUTH_GATE.md).
+
+## Reproducibility
+
+* **Pinned toolchain:** [`lean-toolchain`](lean-toolchain) = `leanprover/lean4:v4.28.0`; the package has no dependencies (Lean core only), so [`lake-manifest.json`](lake-manifest.json) lists no packages.
+* **Official certificate:** the `kernel-certificate` workflow runs on every push and PR to `main` and uploads the artifact `kernel-certificate-<sha>-run<id>`: the full build log, the `#print axioms` output for every theorem (symbol theorems and Truth Gate public theorems), the sha256 of `lake-manifest.json` and `lean-toolchain` (the manifest must be the committed file, unchanged by the build), the sha256 of the paper source, and a `lean4checker` replay of every module.
+* **Locally:**
+
+```bash
+curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+lake build                      # the pinned toolchain is installed automatically
+scripts/check_axioms.sh         # build + source scan + axiom audit of the 37 symbol theorems
+scripts/verify-lock.sh          # Truth Gate: lock hashes, independence, completeness, axioms of the 29 public theorems
+```
+
 ## AI assistance
 
 Grok AI assisted with drafting and review of this note and of the Lean package; it is not a co-author. The author is responsible for the content.
@@ -83,9 +111,16 @@ The template footer says Apache-2.0; the paper overrides it to CC-BY-4.0.
 | `LerayClay/Basic.lean` | Vectors and $3\times3$ matrices over `Rat` |
 | `LerayClay/Symbol.lean` | The theorems listed above |
 | `LerayClay/Audit.lean` | `#print axioms` for every theorem |
-| `scripts/check_axioms.sh` | Lean build + source scan + axiom audit |
+| `LerayClay/Semantics.lean` | Truth Gate lock: paper transcriptions, formal claims, correspondences, public theorems |
+| `LerayClay/AuditTruthGate.lean` | `#print axioms` for every Truth Gate public theorem |
+| `truth-gate.lock.json`, `scripts/lock-entries.json`, `scripts/make-lock.py` | Lock hashes, quotes and the generator |
+| `scripts/verify-lock.sh`, `TRUTH_GATE.md`, `ALIGNMENT_AUDIT.md` | Truth Gate checker, its rules, and the paper-to-Lean alignment audit |
+| `scripts/check_axioms.sh`, `scripts/check_axiom_log.py` | Lean build + source scan + axiom audit |
 | `scripts/check_paper.py` | Paper checks (incl. Lean-name linkage) |
 | `.github/workflows/paper-ci.yml` | CI: Lean job (lean-action, leanchecker, audit) then paper job (Tectonic + checks) |
+| `.github/workflows/truth-gate.yml` | Truth Gate on push and PR to `main` |
+| `.github/workflows/kernel-certificate.yml` | Official kernel certificate artifact |
+| `SECURITY.md`, `CITATION.cff`, `AUTHORS.md`, `.gitignore` | Policy, citation, authorship, ignore rules |
 | `LICENSE`, `LICENSE-CC-BY-4.0`, `NOTICE` | Apache-2.0 (code), CC-BY-4.0 (paper), attribution notice |
 
 ## Citation

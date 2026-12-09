@@ -1,0 +1,390 @@
+{
+  "schema": 2,
+  "repo": "BenFrohman/leray-clay-companion",
+  "toolchain": "leanprover/lean4:v4.28.0",
+  "semantics": "LerayClay/Semantics.lean",
+  "approval": {
+    "status": "PENDING AUTHOR APPROVAL",
+    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+  },
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "paper": {
+    "path": "paper/leray-clay-companion.tex",
+    "sha256": "f24f5aec1aedb2d708d81535a0c9d4ef4c2ed3d8bfbc3b5fc8f457f602c5f323",
+    "section": "Section 3 (What is Lean-checked), The formal theorem statements"
+  },
+  "transcriptionRegionSha256": "69964cce29192913cda794e48f9bb78dd178f711da457b041a03bc56e23798c0",
+  "entries": [
+    {
+      "id": "formula",
+      "leanTheorem": "LerayClay.leray_symbol_formula",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_formula_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_formula}: $P_k=I-\\Pi_k$."
+      ],
+      "paperClaimSha256": "3c722d1fd69fdefe71b59bedeb70523b7be7915a1c413175a29a32d016ca7864",
+      "formalClaimSha256": "47a4ae1403a23ab36b283c7dbe716fbf7f1d1da77d1bf5064ed036a58bb64c25",
+      "correspondenceSha256": "4991a7a62d21fb2dbb26ee46f8c6bcab143e90d04307b43b494f3df10e494295",
+      "publicTheoremSha256": "5bbeecacf07bfac4cb50f1b5957ea89051d1ca000219a8b170a57804a0998c58"
+    },
+    {
+      "id": "idem",
+      "leanTheorem": "LerayClay.leray_symbol_idem",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_idem_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_idem}: $P_k^2=P_k$."
+      ],
+      "paperClaimSha256": "f52a96fe6dbf0d3526fa88ddb56259869de83b5e8845701002a93fa4aaf59912",
+      "formalClaimSha256": "2d2c7baece713d9bf88ae1e466f6409c2d0a5ec17e1ae17c81bf554b9258dbcb",
+      "correspondenceSha256": "81fe62a9885720856bdc5770b47dee52ef466a0779e1e23334acb893d6d5a26c",
+      "publicTheoremSha256": "90046087f3a23c1c84230841fe46619a01f31b9d2b6f787e5488a4282a75324b"
+    },
+    {
+      "id": "idem_all",
+      "leanTheorem": "LerayClay.leray_symbol_idem_all",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_idem_all_locked",
+      "quotes": [
+        "\\lean{leray_symbol_idem_all}: the same for \\emph{every} $k$, including $k=0$."
+      ],
+      "paperClaimSha256": "58631c9f26acc80d1f80fa322ebadb8078426232a38f62a1c98ae416441ac121",
+      "formalClaimSha256": "f635a0f8802f0e40eb5171d65f238e3e8d067b2676a108276735e49f02c10f38",
+      "correspondenceSha256": "56b03b670ce571729f6df5b9593037331196568ca161a6e40d3d55d0a77b521b",
+      "publicTheoremSha256": "587c68b3190e9795eab5328c43923874d30c35ad8254b5b924e7656f37f94e47"
+    },
+    {
+      "id": "symm",
+      "leanTheorem": "LerayClay.leray_symbol_symm",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_symm_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_symm}: $P_k^{\\mathsf T}=P_k$."
+      ],
+      "paperClaimSha256": "4711ec55e0a0f2bb9ad09dd78ac2887b60b4d3646d2143a4a6bc62e22e291962",
+      "formalClaimSha256": "64bb9193777c257c3b817ef8414056b289d0fb56bac501c759d8f4d0e73d4e7b",
+      "correspondenceSha256": "92724f0ce3c23b34fe53d0878c702b660992203611c98fa05e4cbc71cacc3f4d",
+      "publicTheoremSha256": "958e4743e33ad0961608fd05f7bdb8b31cfcac49778020be07712bed4828df13"
+    },
+    {
+      "id": "press_eq",
+      "leanTheorem": "LerayClay.pressure_symbol_eq_one_sub_leray",
+      "publicTheorem": "LerayClay.Semantics.pressure_symbol_eq_one_sub_leray_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{pressure_symbol_eq_one_sub_leray}: $\\Pi_k=I-P_k$"
+      ],
+      "paperClaimSha256": "9e7fa0b77409b26aae1012d51481e7f74831d500d68631234d63abc1eaa3e089",
+      "formalClaimSha256": "c872196540d8a51bef0cd55783a741c93ae3a24b4584b3064bb938f8a001b0e2",
+      "correspondenceSha256": "113f9296bd4566f23ceab3e4d0c0e3ba50ec570dd8fce306db9908310915a362",
+      "publicTheoremSha256": "5807335e736f42df0c3ab0f382c57c422c037392772b52f721f5194f3f3a4560"
+    },
+    {
+      "id": "one_add_neg",
+      "leanTheorem": "LerayClay.leray_symbol_eq_one_add_neg_pressure",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_eq_one_add_neg_pressure_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_eq_one_add_neg_pressure}: $P_k=I+(-1)\\,\\Pi_k$"
+      ],
+      "paperClaimSha256": "1a96ab36b30a7ec8d0dfcf42eba0613730a323e69d771e899b6aa5e9330461af",
+      "formalClaimSha256": "224f91afdc1d9a0bd2174ecd3448ce62876fc865750a924df86ac718b81df28f",
+      "correspondenceSha256": "b18a59bbcea52a74751a6cb86a7204fdb147e53f6b0e764795889ef53e4ddf65",
+      "publicTheoremSha256": "69b2ae812a34f287ac7173406280856e892f59679ff972c9dac647990ba50ccf"
+    },
+    {
+      "id": "press_idem",
+      "leanTheorem": "LerayClay.pressure_symbol_idem",
+      "publicTheorem": "LerayClay.Semantics.pressure_symbol_idem_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{pressure_symbol_idem}: $\\Pi_k^2=\\Pi_k$."
+      ],
+      "paperClaimSha256": "40d3328e1bb79ea0cbceb1fda2d2c8f04270abe232e3750b85ba448bbc560f01",
+      "formalClaimSha256": "f667c69fc354a72152e4a63b3afe48afdbe152bb5c36850c280b90070fb9c7f9",
+      "correspondenceSha256": "7a273517379ff9ff6580e597f5be104ffbddfd676d120c0f3040da9ceeec4669",
+      "publicTheoremSha256": "f60d632262316a42b3146e0020101db1418df345a835c7c76b9b9c06f3032e43"
+    },
+    {
+      "id": "orth",
+      "leanTheorem": "LerayClay.leray_pressure_symbol_orthogonal",
+      "publicTheorem": "LerayClay.Semantics.leray_pressure_symbol_orthogonal_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_pressure_symbol_orthogonal}: $P_k\\Pi_k=0$."
+      ],
+      "paperClaimSha256": "e0be9b53a660b88d3df805c7d5f9f8263dafaa1dfda375a995975c34d05ffa06",
+      "formalClaimSha256": "95310618740241e96ed0d242456b6512fa5dbdd1dad1415da87ef9607532c0cc",
+      "correspondenceSha256": "940e1682523df3c2e2abe619d507530e3b5f09e09498808f594e476d9c2bd019",
+      "publicTheoremSha256": "73d9f5b121955cfcdc6a4b5b9b49e1c75ff3b621e5eb1edfeb2f41c2c2ad33fa"
+    },
+    {
+      "id": "scaling",
+      "leanTheorem": "LerayClay.leray_symbol_integral_scaling",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_integral_scaling_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_integral_scaling}: $|k|^2P_k=|k|^2I-kk^{\\mathsf T}$ (integral entries when $k\\in\\mathbb{Z}^3$)."
+      ],
+      "paperClaimSha256": "96db13b31e2a55eec6f3a99e805a1756eed3f4cd9445132b4418f9098bfdebd8",
+      "formalClaimSha256": "5333f972a3e7e1564c77e61f524cdfa42589551aeb6a893e21385ca5aebe1c62",
+      "correspondenceSha256": "204bf5026a89f992a8c255c6c9366dc4555e34423bd0fafbc5e121bfed9fb18e",
+      "publicTheoremSha256": "8cde4504de5074fde4930d191eab64421b1f242d009bc69b6db15828cbee9025"
+    },
+    {
+      "id": "cross_left",
+      "leanTheorem": "LerayClay.cross_leray_symbol",
+      "publicTheorem": "LerayClay.Semantics.cross_leray_symbol_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{cross_leray_symbol}: $[k]_\\times P_k=[k]_\\times$."
+      ],
+      "paperClaimSha256": "63629c7b63ae168fd3c131197d9f61761b99cf72d2f1d8b158f14ffe52299fcb",
+      "formalClaimSha256": "cc88e4bbbec98f80e887cf16a010b5a2cfc396efadf4a26584dae09fd8c65dd5",
+      "correspondenceSha256": "c1fe98d70cef366189086e8c853be3b26358f81a11c580f861f3c63e142d1172",
+      "publicTheoremSha256": "88786060fffb4daf4259f07aeb05458b00e841f99e9cd496eba26822c96f8095"
+    },
+    {
+      "id": "cross_right",
+      "leanTheorem": "LerayClay.leray_symbol_cross",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_cross_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_cross}: $P_k[k]_\\times=[k]_\\times$."
+      ],
+      "paperClaimSha256": "f50dcd9fa8158b6ac4022325d3a9b68be2c86c359433fa5407243ac8e27b3a69",
+      "formalClaimSha256": "4a24bea409d8eb458b0cf659db88678442fae1e02ea6b5c921b0d9b6c73f2b55",
+      "correspondenceSha256": "a71c77333918a98148f5e19eb89a4889943e022c5ec18a0e8a96718fdae430b8",
+      "publicTheoremSha256": "ef80e7b94596e61997aa203b2925afcc2ab3dedbbe11afc5d7651fcaff48040f"
+    },
+    {
+      "id": "commutes_laplacian",
+      "leanTheorem": "LerayClay.leray_symbol_commutes_laplacian",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_commutes_laplacian_locked",
+      "quotes": [
+        "\\lean{leray_symbol_commutes_laplacian}: in particular with the symbol $-|k|^2I$ of $\\Delta$, for every $k$."
+      ],
+      "paperClaimSha256": "05686c8f6b83e9fa0d0e23f937cda011a467598b5f54bb61e799c0b72fd4e8b3",
+      "formalClaimSha256": "322cab7efe48bcb9861919e739a80604fb5e672533f1c75d9cc9202fe1c59b3f",
+      "correspondenceSha256": "a97627aadff7ff23261e4ed0532826a5dd94509db98ed31d4b329b9a9aadbf10",
+      "publicTheoremSha256": "b96c1b81b7f61799c40402109d5c6b4f24c26283c45db29e3420928108341f91"
+    },
+    {
+      "id": "zero_mode",
+      "leanTheorem": "LerayClay.leray_symbol_zero_mode",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_zero_mode_locked",
+      "quotes": [
+        "\\lean{leray_symbol_zero_mode}: $P_0=I$."
+      ],
+      "paperClaimSha256": "097569d7adc5d7e114c9a869a794e6d1e00af2b1b8e9bcde53f5cf64daaee520",
+      "formalClaimSha256": "95de0f10898409556817ca7e25e095b258590a74dd5f5fdf84fde7db14d491b6",
+      "correspondenceSha256": "c583c9f72ebfa505c72e0e93affbf11bd18bae58658fbd267ce4b490b0e2e2e6",
+      "publicTheoremSha256": "b21177af20044ad173eec139081be86b61a1c82c57b9a61bb3a08486b842ed08"
+    },
+    {
+      "id": "pressure_zero",
+      "leanTheorem": "LerayClay.pressure_symbol_zero_mode",
+      "publicTheorem": "LerayClay.Semantics.pressure_symbol_zero_mode_locked",
+      "quotes": [
+        "\\lean{pressure_symbol_zero_mode}: $I-P_0=0$."
+      ],
+      "paperClaimSha256": "5d5d5de23fb9b2c3c44c5b7c06ec7f2bc503dc6271ad8ee546398e901cd53513",
+      "formalClaimSha256": "2dac7e0485a917420c88dba2fcf643d7c74e9f323c2928d5c4471be5ee1dc61c",
+      "correspondenceSha256": "41a1f9fa7d0d227cd45f921ef1bd88a7df03bb9f7da39b9683a615106356c877",
+      "publicTheoremSha256": "257bcb3cc1d1b55ec6cabb7fbf65e653df00c205e63030b4bd323da94ab6503d"
+    },
+    {
+      "id": "idem_int",
+      "leanTheorem": "LerayClay.leray_symbol_idem_int",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_idem_int_locked",
+      "quotes": [
+        "\\lean{leray_symbol_idem_int}: the same for every integer mode $k\\in\\mathbb{Z}^3\\setminus\\{0\\}$."
+      ],
+      "paperClaimSha256": "792d9eb2548f3b1b0661a6567c1e2c3efc329f88e0d2794c464a808e23329186",
+      "formalClaimSha256": "99e72bdc45786d2d65b57b26a5ed9ab251d12f9960cf957fc776b6ccf3c0d76a",
+      "correspondenceSha256": "26f4fa5d716bead136f7f71982a3a5bbe43d5303e9bf504c5d242aa3d8329695",
+      "publicTheoremSha256": "99d1122aa4c317ae383b7fa77aeef2acffce1246beeb2a66908d92aa8c31c79d"
+    },
+    {
+      "id": "scaling_int",
+      "leanTheorem": "LerayClay.leray_symbol_integral_scaling_int",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_integral_scaling_int_locked",
+      "quotes": [
+        "\\lean{leray_symbol_integral_scaling_int}: the integer-mode form."
+      ],
+      "paperClaimSha256": "f608ab4ce85e5acbeef071e10af710ab1f6d945e2db13ecaf82a5e55cbb3332e",
+      "formalClaimSha256": "feb715067b9fd3844fdca7daf9363dceed77a757b305d4a856e5ec76de232a41",
+      "correspondenceSha256": "d2df6446cd6f6ae58d0ff8c426ef09c904127ef93b81a3a6ca4e52a31e5bd4a1",
+      "publicTheoremSha256": "b65f066b180c5f963a589b37e9fb4fed0d23faedd613cacf81ada3abf50139b0"
+    },
+    {
+      "id": "kills",
+      "leanTheorem": "LerayClay.leray_symbol_kills_gradient",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_kills_gradient_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_kills_gradient}: $P_kk=0$."
+      ],
+      "paperClaimSha256": "d8a6b3196f80b51419f76cc92f86d6c132b2e27a4d4428e7d1674d74d98fae78",
+      "formalClaimSha256": "9be59d063e4f9aa3e03a138ceb6cb93ab516be828a69dfb2fbc31d21263eb15f",
+      "correspondenceSha256": "d3cb2eb4253421eb7205c84150259eec2ae8960e87acf87b6e97d9c4ecb6bb94",
+      "publicTheoremSha256": "20040c4cb13380abed916e5432bd46223d3733a29b791e52f9386ef9338b3fb5"
+    },
+    {
+      "id": "fixes",
+      "leanTheorem": "LerayClay.leray_symbol_fixes_divfree",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_fixes_divfree_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_fixes_divfree}: if $k\\cdot w=0$ then $P_kw=w$."
+      ],
+      "paperClaimSha256": "4c3e13fd7223fac15ff72df04d519aab700e16b80fa662130a66b05a7fabaeb2",
+      "formalClaimSha256": "644ebfa85c83f18ec5297c535c030f5708ac97e6eccd35ef46b8363629be19c1",
+      "correspondenceSha256": "c9653230d897e86e5b783432874b2377636ec8822052a05f6af02dc229594f6b",
+      "publicTheoremSha256": "16853ab71119a92135bff9e52544323d4c8102a547dd92574992b04895a7db25"
+    },
+    {
+      "id": "range",
+      "leanTheorem": "LerayClay.leray_symbol_range_divfree",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_range_divfree_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_range_divfree}: $k\\cdot(P_kw)=0$ for every $w$."
+      ],
+      "paperClaimSha256": "41092ae7fe7e2b18254e0f1846e384e76f3566f8e2133d348902214abeb80769",
+      "formalClaimSha256": "043d11248982827bd8cdb6e706004edc5af9bd5294ce0b30c40d7155012c5709",
+      "correspondenceSha256": "46c01cd175eef2e632ea663b9ead238427f75013eccc3eca476a25535d55cf43",
+      "publicTheoremSha256": "db2cdfcd8fd92b991fa7f59ece7470d054b4b9c9bcb2779e73979640cd34adf6"
+    },
+    {
+      "id": "ker",
+      "leanTheorem": "LerayClay.leray_symbol_ker",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_ker_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_ker}: $P_kw=0$ if and only if $w=\\dfrac{k\\cdot w}{|k|^2}\\,k$."
+      ],
+      "paperClaimSha256": "62fbe83cccc2d711c616d96545f8136f59e7229315a317d3eb980afccb58fd17",
+      "formalClaimSha256": "21136c5602b9b470ef8a1d30681583282d197afa24dcf002308b3fca2259e005",
+      "correspondenceSha256": "bfd62a8aa86c018fbe74e913f30fe7020b8393336dbb7545ee1bd8f54da080c9",
+      "publicTheoremSha256": "3386169b11b484601d48cf34ef76c61380d95e676c11641d93679ca58ba5c88a"
+    },
+    {
+      "id": "eigenvalues",
+      "leanTheorem": "LerayClay.leray_symbol_eigenvalues",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_eigenvalues_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "every eigenvalue of $P_k$ in $\\mathbb{Q}$ is $0$ or $1$"
+      ],
+      "paperClaimSha256": "d64b74735869a4dcc3597a8c12146b3a1ab603fb2824b193c64f2fdbd201a12c",
+      "formalClaimSha256": "c49192d7716f0e9f5f7446a8c77cf6d6d01e98758460566a922e55381618794e",
+      "correspondenceSha256": "832f71fc2cb269561df4959d9bb3fdd581d07fd4e0ce08b5d5e5f81e32b76ae8",
+      "publicTheoremSha256": "ae1963f084fec3ba034f263a4836bdbe6e323ad0581cd64d8910005ee0777ec2"
+    },
+    {
+      "id": "eig_zero",
+      "leanTheorem": "LerayClay.leray_symbol_has_eigenvalue_zero",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_has_eigenvalue_zero_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "both $0$ and $1$ occur"
+      ],
+      "paperClaimSha256": "047d6eec591766d65ded8c3a24f0c8f069bf0b2df1b75c482e65f6157b9652cd",
+      "formalClaimSha256": "d7ff9dea15015686ba7c5333859ecf69c9f90fbe59d41c8921235a9232f3314a",
+      "correspondenceSha256": "0f1840cfeb59c74f08cd50ce23b71ed6f63663d2f300ee68fa83ad4ac476e494",
+      "publicTheoremSha256": "7fc00dd69d8a47bf008255a27e532e1921255cc1743733ca7bb3c8a649016ead"
+    },
+    {
+      "id": "eig_one",
+      "leanTheorem": "LerayClay.leray_symbol_has_eigenvalue_one",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_has_eigenvalue_one_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "both $0$ and $1$ occur"
+      ],
+      "paperClaimSha256": "7a6841ab66275b86a6e0c9c78bfa47a0302751226953f61edb352261b65d5a96",
+      "formalClaimSha256": "23bd820293c74c31b85dbe6b93baf2d54f12b2c127ffef5973a16b312b073125",
+      "correspondenceSha256": "5807fe30e0dfccbcac10baa1c28161557cb189281eb0d4475ee07216d2fd008b",
+      "publicTheoremSha256": "e277842bada5b9d9e5bffc83eeae935f6d676269fb1ca434b4cf26083ce08e09"
+    },
+    {
+      "id": "spectrum",
+      "leanTheorem": "LerayClay.leray_symbol_spectrum",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_spectrum_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{leray_symbol_spectrum}: every eigenvalue of $P_k$ in $\\mathbb{Q}$ is $0$ or $1$, and both $0$ and $1$ occur"
+      ],
+      "paperClaimSha256": "72d9fb98a57891452289f8a18a71971aee7eaca0cde1bd2521377cac0baf309f",
+      "formalClaimSha256": "758f5a4db6b4dae9932a5648b841ccd9c1dd1eb29f87edf75598a2b2a49178a4",
+      "correspondenceSha256": "05e6d7e2317c075c6339bfa2de75dc2f403358c9d4993a6ab97ea61dad81128a",
+      "publicTheoremSha256": "526406e262f1b85ca4f1ad53aeeb83d27435b46bd44902262e8bbeafa138f757"
+    },
+    {
+      "id": "commutes_scalar",
+      "leanTheorem": "LerayClay.leray_symbol_commutes_scalar",
+      "publicTheorem": "LerayClay.Semantics.leray_symbol_commutes_scalar_locked",
+      "quotes": [
+        "\\lean{leray_symbol_commutes_scalar}: $P_k$ commutes with every scalar multiple $cI$ of the identity."
+      ],
+      "paperClaimSha256": "c8d4e8278065590e92f6a22f6c34190b3748ea1a1f3d45971e4f941364e07074",
+      "formalClaimSha256": "c3f765c5ce0466bb58843e8c6b27caa946836899b019b4a13df107a7ea7f84a7",
+      "correspondenceSha256": "479d3ba470670941b7dd353d4e12c142cbf6e65c386a667e736d42553e78f3c5",
+      "publicTheoremSha256": "4b9f93f6031e12589078908eef9d475f2d0eec5509d77c78421b6e992adfd9df"
+    },
+    {
+      "id": "cross_vec",
+      "leanTheorem": "LerayClay.cross_leray_symbol_vec",
+      "publicTheorem": "LerayClay.Semantics.cross_leray_symbol_vec_locked",
+      "quotes": [
+        "Unless stated otherwise $k\\neq0$ (hypothesis \\lean{NonzeroMode}).",
+        "\\lean{cross_leray_symbol_vec}: $k\\times(P_kw)=k\\times w$ and $P_k(k\\times w)=k\\times w$."
+      ],
+      "paperClaimSha256": "b2bed10a29a559605f923e29be4310ea521fad19a476e5cd506e174a4c9e8794",
+      "formalClaimSha256": "011c9b5e748c3df29563a2130e763a881139424f005453e2ec709dfcf2739ab5",
+      "correspondenceSha256": "180c8100a22afef78845fa1d904c725510f0e851d03fb2cc072b2721848a12d9",
+      "publicTheoremSha256": "787ebaa1ff9afeb2c84327e55a44c2c551e7d96dfb1d70e22de7ecce25fd16b4"
+    },
+    {
+      "id": "cross_self",
+      "leanTheorem": "LerayClay.cross_self_eq_zero",
+      "publicTheorem": "LerayClay.Semantics.cross_self_eq_zero_locked",
+      "quotes": [
+        "\\lean{cross_self_eq_zero}: $k\\times k=0$ ($\\operatorname{curl}\\nabla=0$)."
+      ],
+      "paperClaimSha256": "775bf6351631305e7ca1aca6022a20357a5c426f5140127b14ec3c26f798f3de",
+      "formalClaimSha256": "0c4b82f32dcfcb1af9eb4609c279b0b87d1938abd82e51951977fab0319df654",
+      "correspondenceSha256": "742f003416c0f236f3973251bd37c5088165c906217fe485f2de5c6686730e3b",
+      "publicTheoremSha256": "d7626730f6462e77d30e6e2a63b871cd80c87ee46d4469e316d8fad56173ab91"
+    },
+    {
+      "id": "dot_cross",
+      "leanTheorem": "LerayClay.dot_cross_self_eq_zero",
+      "publicTheorem": "LerayClay.Semantics.dot_cross_self_eq_zero_locked",
+      "quotes": [
+        "\\lean{dot_cross_self_eq_zero}: $k\\cdot(k\\times w)=0$ ($\\operatorname{div}\\operatorname{curl}=0$)."
+      ],
+      "paperClaimSha256": "9a9ce012b030cc519344813d38ac4ac327f56fd3e73dc3e9600cd26e8a5bf996",
+      "formalClaimSha256": "f63252c67b49d31c603838bafeec265616397075d5928e1e99dc47d420084ba8",
+      "correspondenceSha256": "3c0335290ab0871bbededbba2103b8696452b9904849d832ae913aaef49c0eaf",
+      "publicTheoremSha256": "7acddc5de3aee215e8226d6317f3ad94ce5f5cf6082cf1e495e61dde33c2a0a6"
+    },
+    {
+      "id": "crossmat",
+      "leanTheorem": "LerayClay.crossMat_mulVec",
+      "publicTheorem": "LerayClay.Semantics.crossMat_mulVec_locked",
+      "quotes": [
+        "\\lean{crossMat_mulVec}: $[k]_\\times w=k\\times w$."
+      ],
+      "paperClaimSha256": "32f186272a1c74ec0c826d1d65d46788b248a9670a760f6c74dbb92db11016b9",
+      "formalClaimSha256": "6ce649efa2128dc8815b6c8e58dda78f0e11a52946c92f5552747dc2e6e85573",
+      "correspondenceSha256": "fc566266935314f85a21419142fb8fad09852c02cf9e69cde8fa85b3f59eadd2",
+      "publicTheoremSha256": "f4e87e1fc953ad08027685640be8dfa0b842fdc316c85f3ce439958d80086786"
+    }
+  ]
+}
