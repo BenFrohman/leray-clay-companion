@@ -65,7 +65,7 @@ check("Labelled expository, nothing new claimed", "Expository note" in tex and "
 check("Grok disclosure present", "Grok AI assisted with drafting and review" in tex and "not a co-author" in tex)
 
 # 9. Reserved Zenodo DOI
-check(r"Reserved DOI \paperdoi{10.5281/zenodo.25005381}", r"\renewcommand{\paperdoi}{10.5281/zenodo.25005381}" in tex)
+check(r"Reserved DOI \paperdoi{10.5281/zenodo.25373404}", r"\renewcommand{\paperdoi}{10.5281/zenodo.25373404}" in tex)
 
 # 10. Pressure identity has equals signs
 check("Pressure identity with equals signs",
