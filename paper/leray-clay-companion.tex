@@ -12,20 +12,19 @@
 % ---- Front matter: expository label; author + ORCID only (no email) ----
 \renewcommand{\shorttitle}{The Leray--Helmholtz projection and the Clay problem on $\mathbb{T}^3$}
 \renewcommand{\papersubtitle}{An expository companion note}
-\renewcommand{\paperdate}{9 December 2026}
-% Zenodo DOI (reserved draft 25005381, concept 25005380).
-\renewcommand{\paperdoi}{10.5281/zenodo.25005381}
+\renewcommand{\paperdate}{18 December 2026}
+% Zenodo DOI (version 1.0.1, record 25373404, concept 25005380).
+\renewcommand{\paperdoi}{10.5281/zenodo.25373404}
 % Running header: replace the template's "work in progress" tag by the expository label.
 \fancyhead[L]{\footnotesize\scshape B.\,S.~Frohman \textcolor{blue!50!black}{$\cdot$ expository note}}
 \renewcommand{\frohmantitle}[1]{%
   \thispagestyle{plain}%
   \begin{center}
-  {\small\scshape\color{blue!50!black} Expository note --- all results are classical; no new result is claimed\par}\vspace{10pt}
   {\LARGE\bfseries #1\par}\vspace{6pt}
   \ifx\papersubtitle\empty\else{\large\itshape\papersubtitle\par}\vspace{6pt}\fi
   \vspace{6pt}{\large\scshape Benjamin Stanley Frohman\par}\vspace{2pt}
   {\small ORCID \href{https://orcid.org/0009-0006-7068-3718}{0009-0006-7068-3718}\par}\vspace{2pt}
-  {\small\paperdate\par}\vspace{2pt}
+  {\small Version 1.0.1 $\cdot$ \paperdate\par}\vspace{2pt}
   \ifdefempty{\paperdoi}%
     {\small Zenodo DOI: \emph{to be reserved}\par}%
     {\small DOI \doi{\paperdoi}\par}
@@ -39,12 +38,9 @@
 \hypersetup{pdftitle={The Leray–Helmholtz Projection and the Clay Navier–Stokes Problem on 𝕋³: An Expository Companion Note},pdfauthor={Benjamin Stanley Frohman}}
 \frohmantitle{The Leray--Helmholtz Projection and the Clay Navier--Stokes Problem on $\mathbb{T}^3$}
 
-\begin{scopebox}
-\textbf{Status.} This is an expository companion note. It collects the classical spectral properties of the Leray--Helmholtz projection $\mathbb{P}$ and quotes the four statements of the Clay Millennium Prize Problem on the Navier--Stokes equations verbatim from Fefferman's official problem description~\cite{Fefferman2000}, together with remarks that align commonly used paraphrases with that text. Every mathematical fact recorded here is classical. \textbf{Nothing new is claimed}, and no statement in this note resolves, or claims progress on, the Clay problem. The finite, Fourier-symbol identities behind Sections~\ref{sec:leray}--\ref{sec:spectral} (the $3\times3$ matrices $I-kk^{\mathsf T}/|k|^2$) are machine-checked in Lean~4; Section~\ref{sec:lean} states exactly which statements are checked. Every analytic statement (bounds on $H^s$, the operator spectrum on $L^2$, the Clay statements, the Beale--Kato--Majda criterion, Onsager's conjecture) is a classical result that is cited, not proved here and not formalised.
-\end{scopebox}
 
 \begin{abstract}
-We record, for reference, the definition and the Fourier realisation on the torus $\mathbb{T}^3$ of the Leray--Helmholtz projection $\mathbb{P}$, its spectrum and eigenspaces, the pressure identity $\mathbb{P}v=v+\nabla(-\Delta)^{-1}\operatorname{div}v$, and its commutation with the Laplacian and the curl. We then reproduce, verbatim and with the official numbering, the equations, decay and periodicity conditions, the four statements (A)--(D), and the erratum of Fefferman's official Clay problem description, and list the points at which informal paraphrases of those statements tend to drift from the official text. A short background section recalls the classical local, small-data and continuation theory, the status of Onsager's conjecture for the Euler equations and its extensions, and a corrected geometric remark on coadjoint orbits. A separate section lists the finite matrix identities for the Fourier symbol of $\mathbb{P}$ that are verified in Lean~4 (exact statements, matching Lean names), and labels everything else as classical or cited. The note is expository: all results are classical, and nothing new is claimed.
+We record, for reference, the definition and the Fourier realisation on the torus $\mathbb{T}^3$ of the Leray--Helmholtz projection $\mathbb{P}$, its spectrum and eigenspaces, the pressure identity $\mathbb{P}v=v+\nabla(-\Delta)^{-1}\operatorname{div}v$, and its commutation with the Laplacian and the curl. We then reproduce, verbatim and with the official numbering, the equations, decay and periodicity conditions, the four statements (A)--(D), and the erratum of Fefferman's official Clay problem description, and list the points at which informal paraphrases of those statements tend to drift from the official text. A short background section recalls the classical local, small-data and continuation theory, the status of Onsager's conjecture for the Euler equations and its extensions, and a corrected geometric remark on coadjoint orbits. A separate section lists the finite matrix identities for the Fourier symbol of $\mathbb{P}$ that are verified in Lean~4 (exact statements, matching Lean names), and labels everything else as classical or cited. Expository note: all results recorded here are classical. Nothing new is claimed.
 \end{abstract}
 \begin{mscblock}
 \textit{2020 Mathematics Subject Classification.} 35Q30, 76D05; 35B65, 76B03.\par
