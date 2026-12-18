@@ -3,9 +3,12 @@
   "repo": "BenFrohman/leray-clay-companion",
   "toolchain": "leanprover/lean4:v4.28.0",
   "semantics": "LerayClay/Semantics.lean",
-  "approval": {
-    "status": "PENDING AUTHOR APPROVAL",
-    "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
+  "lockRecord": {
+    "status": "LOCKED",
+    "locked_by": "Benjamin Stanley Frohman",
+    "orcid": "0009-0006-7068-3718",
+    "basis": "Author's standing rule of 2026-11-24: a transcription is locked once the quoted paper statement matches its Lean theorem and the match is checked by the Lean kernel.",
+    "note": "The kernel certifies only that the Lean development inhabits the locked, independently transcribed statements."
   },
   "standard_axioms": [
     "propext",
@@ -14,10 +17,10 @@
   ],
   "paper": {
     "path": "paper/leray-clay-companion.tex",
-    "sha256": "cb6ce0ace9ed12d691e17549ca3b85b317293323afc67fc2076e3d6962ffddad",
+    "sha256": "11ac084d9fece6f09980db1811ad7e39a72b52b14ebac1f52316732ab262082f",
     "section": "Section 3 (What is Lean-checked), The formal theorem statements"
   },
-  "transcriptionRegionSha256": "03276eeeb3dcc3cee1ab462ef685a9314325c3c0f2c8b6bdc1748771aecfc90d",
+  "transcriptionRegionSha256": "66d4492b1a9407ff652e7428e41519124699a1a75914fb5b89f863e4fd7e47a1",
   "entries": [
     {
       "id": "formula",

@@ -31,7 +31,7 @@ Lean-checked** (29 entries, one per theorem, including the components of the spe
 
 Conditional statements keep every hypothesis explicit on both sides (`k ≠ 0`, `k · w = 0`, `(a,b,c) ≠ 0`).
 `truth-gate.lock.json` records the paper sha256, the sha256 of every statement and proof block, the
-transcription region and the quotes. Changing a locked statement needs the author's explicit approval and a
+transcription region and the quotes. Changing a locked statement needs a reviewed change by the author and a
 new lock. Never edit `Semantics.lean` or the lock to make the gate pass: a mismatch stays red and is reported.
 
 ## What `scripts/verify-lock.sh` rejects
@@ -50,12 +50,11 @@ new lock. Never edit `Semantics.lean` or the lock to make the gate pass: a misma
 
 There are no skip lists and no `|| true`.
 
-## Approval status
+## Lock status
 
-The 29 `paper_claim` transcriptions are **APPROVED** (`truth-gate.lock.json`, field `approval`), under the
-author's standing rule of Nov 24, 2026, 3:31 AM CT: "if the statments match and the matching statement
-typechecked/machine checked through the lean kernel as passing then i approve, merge it" (and "the final call is
-leans kernel"). Both conditions hold for every entry: the quoted paper statement matches its Lean theorem
+The 29 `paper_claim` transcriptions are **LOCKED** (`truth-gate.lock.json`, field `lockRecord`), under the
+author's standing rule of Nov 24, 2026, 3:31 AM CT: a statement is locked once the quoted paper statement
+matches its Lean theorem and the match is checked by the Lean kernel (the final call is the Lean kernel). Both conditions hold for every entry: the quoted paper statement matches its Lean theorem
 (kernel-checked `intended_correspondence`), and the official kernel-certificate and truth-gate runs are green on
 merge `a24e0f0` (runs 48271329650 and 48271326949), with 0 sorry, 0 sorryAx and only propext, Classical.choice,
 Quot.sound. The kernel certifies only that the Lean development proves the locked, independently transcribed

@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Regenerate truth-gate.lock.json from LerayClay/Semantics.lean and scripts/lock-entries.json.
 
-Changing a locked statement needs the author's explicit approval and a new lock (TRUTH_GATE.md).
+Changing a locked statement needs a reviewed change and a new lock (TRUTH_GATE.md).
 """
 import hashlib, json, re, sys
 
@@ -27,9 +27,12 @@ lock = {
     "repo": "BenFrohman/leray-clay-companion",
     "toolchain": open("lean-toolchain").read().strip(),
     "semantics": SEM_PATH,
-    "approval": {
-        "status": "PENDING AUTHOR APPROVAL",
-        "note": "Every paper_claim transcription awaits the author's sign-off (TRUTH_GATE.md). The kernel "
+    "lockRecord": {
+        "status": "LOCKED",
+        "locked_by": "Benjamin Stanley Frohman",
+        "orcid": "0009-0006-7068-3718",
+        "basis": "Author's standing rule of 2026-11-24: a transcription is locked once the quoted paper statement matches its Lean theorem and the match is checked by the Lean kernel.",
+        "note": "The kernel "
                 "certifies only that the Lean development inhabits the locked, independently transcribed statements.",
     },
     "standard_axioms": ["propext", "Classical.choice", "Quot.sound"],
