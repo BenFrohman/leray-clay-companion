@@ -85,7 +85,7 @@ if missing: die("paper-states-lean-checked-but-no-lock-entry: " + ", ".join(miss
 extra = sorted(locked - set(claimed))
 if extra: die("lock-entry-not-stated-in-paper: " + ", ".join(extra))
 print("static checks: PASS (%d entries; %d theorems stated in Section 3, all locked)" % (len(lock["entries"]), len(set(claimed))))
-print("approval status: " + lock["approval"]["status"])
+print("lock status: " + lock["lockRecord"]["status"])
 PY
 
 stage "scan: sorry / admit / native_decide / axiom / unsafe / opaque / implemented_by"
